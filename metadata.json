@@ -1,0 +1,7 @@
+{
+  "name": "Classkeep",
+  "description": "A robust school management system MVP for low-resource primary and secondary schools, featuring student tracking, attendance management, and performance insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
